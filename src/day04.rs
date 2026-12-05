@@ -2,6 +2,7 @@ use std::collections::{BTreeSet, HashSet};
 use itertools::Itertools;
 
 
+#[allow(dead_code)]
 fn check_instructions(instructions: &Vec<char>, barcode: &str) -> bool {
     let mut instr_idx = 0;
 
@@ -71,6 +72,7 @@ pub fn solve() {
 }
 
 
+#[allow(dead_code)]
 pub fn solve_old() {
     let input: &str = include_str!("../input/day04.txt");
 
