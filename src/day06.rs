@@ -111,12 +111,11 @@ pub fn solve() {
 
     // Spotting a corner
     let mut corner: u32 = 0;
-    let (mut next_to_corner, mut next_to_corner2): (u32, u32) = (0, 0);
+    let mut next_to_corner: u32 = 0;
     for (node, conns) in conn.iter() {
         if conns.len() == 2 {
             corner = *node;
             next_to_corner = conns[0];
-            next_to_corner2 = conns[1];
             break;
         }
     }
